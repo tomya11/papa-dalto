@@ -1,4 +1,4 @@
-nombre = "soy"
+nombre = "camila"
 apellido = "porras"
 
 saludo = "hola" + nombre "" + apellido + "como estas?"
